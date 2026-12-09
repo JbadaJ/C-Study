@@ -1,0 +1,11 @@
+# 컴파일된 실행 파일 (소스만 커밋하고 바이너리는 제외)
+*.o
+*.out
+*.exe
+hello
+variables
+input
+
+# IDE/에디터 설정
+.vscode/
+.idea/
